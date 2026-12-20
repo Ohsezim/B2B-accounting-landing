@@ -4,7 +4,7 @@
 
 A landing page for **Moriz**, an AI agent and smart dashboard for accounting firms. It shows where every client stands: whose documents are stuck, who’s waiting for a reply and which accountants are stretched thin. It works on top of the tools the firm already uses (1C exports, amoCRM, Bitrix24, email, Google Sheets), so nobody has to migrate.
 
-**Live page:** https://ohsezim.github.io/landing-buh/landing-buhgalteria.html
+**Live page:** https://ohsezim.github.io/B2B-accounting-landing/landing-buhgalteria.html
 
 > Draft for discussion. Product screens use demo data, and the contact form doesn’t submit anything.
 
