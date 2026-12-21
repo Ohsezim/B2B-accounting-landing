@@ -1,59 +1,66 @@
-# Moriz — landing page for accounting firms
+# Moriz for accounting firms: a vertical landing page
 
-> **Every client, every task, every loose end on one smart dashboard.**
+> **Every client, task and loose end on one smart dashboard.**
 
-A landing page for **Moriz**, an AI agent and smart dashboard for accounting firms. It shows where every client stands: whose documents are stuck, who’s waiting for a reply and which accountants are stretched thin. It works on top of the tools the firm already uses (1C exports, amoCRM, Bitrix24, email, Google Sheets), so nobody has to migrate.
+A landing page that takes Moriz, a general-purpose AI agent for business operations, and sells it to one vertical: accounting firms where a handful of accountants serve dozens or hundreds of clients.
 
 **Live page:** https://ohsezim.github.io/B2B-accounting-landing/landing-buhgalteria.html
 
-> Draft for discussion. Product screens use demo data, and the contact form doesn’t submit anything.
+![Hero of the accounting landing page](docs/preview.png)
 
-## Context
+| | |
+|---|---|
+| **Product** | Moriz, an AI agent and smart dashboard that works on top of the tools a firm already uses |
+| **Market** | CIS, accounting and bookkeeping firms |
+| **Buyer** | The firm’s owner or managing accountant |
+| **Price point** | From $89 per month, billed annually |
+| **Input** | Interviews with business owners, September 2026 |
 
-- **Product:** Moriz, a B2B SaaS AI agent for business operations
-- **Market:** Kazakhstan. This page targets one vertical: accounting firms where several accountants serve many clients
-- **Positioning input:** interviews with business owners (September 2026). The quotes on the page come from those interviews and are published with consent
-- **Language:** the page was written in Russian for the local market. This English version is adapted, not translated word for word: headlines, CTAs and key messages were rewritten in natural English, and local terms are explained
+## Why a separate page for accountants
+
+The general Moriz pitch talks about “where your business leaks time and money”. For an accounting firm, that’s too abstract. Their day is made of specific, repeating pains:
+
+- clients who haven’t sent documents, and nobody remembers who asked last;
+- client questions that sit unanswered because it’s unclear whose turn it is;
+- agreements that live in one accountant’s head and vanish when they go on holiday;
+- one accountant drowning while another has spare capacity.
+
+The page names those pains in the firm’s own vocabulary (reconciliation statements, VAT returns, 1C exports) and shows Moriz solving each one with a product screen, not a feature list.
 
 ## Messaging
 
-| Block | Message |
+| Block | Message | Job it does |
+|---|---|---|
+| Hero | Every client, task and loose end on one smart dashboard | Says what it is in one line |
+| Growth hook | You can take on more clients. Moriz makes sure none slip through the cracks | Turns the tool into a revenue argument |
+| Differentiation | A spreadsheet only knows what someone typed in. Moriz catches what nobody did | Separates it from spreadsheets and CRMs |
+| Trust | Nothing goes out without your “yes” | Handles the main objection to an AI agent writing to clients |
+| Offer | One call. We handle the rest | Removes the fear of a long setup |
+| CTA | Book a free workflow review | Low-commitment next step |
+
+## Page structure
+
+1. **Hero** with a morning dashboard: 7 clients haven’t sent documents, 3 are waiting for a reply, 2 accountants are overloaded
+2. **Today vs. with Moriz:** the same six jobs, before and after
+3. **What the agent did while you were reading:** client statuses, “who’s waiting on whom” lists, client agreements with their sources, workload by accountant, each with its own product screen
+4. **Scenarios** split by topic: what the agent does, what the person decides
+5. **Just ask:** questions in plain language, answers with sources
+6. **Comparison** with spreadsheets, reporting services and CRMs
+7. **Testimonials** from customer interviews, published with consent
+8. **Security:** role-based access, activity log, approval before anything is sent
+9. **Onboarding, pricing, FAQ** and a contact form
+
+## Terms a non-CIS reader may not know
+
+| Term | Meaning |
 |---|---|
-| Hero | Every client, every task, every loose end on one smart dashboard |
-| Problem | You can take on more clients. Moriz makes sure none slip through the cracks |
-| Differentiation | A spreadsheet only knows what someone typed in. Moriz catches what nobody did |
-| Trust | Nothing goes out without your “yes” |
-| Offer | One call. We handle the rest |
-| CTA | Get a free process review |
-
-## What’s on the page
-
-- **Hero:** value proposition and a sample morning dashboard with demo clients
-- **Today vs. with Moriz:** the same routine tasks before and after
-- **What the agent does:** client statuses, “who’s waiting on whom” lists, client agreements with their sources, and workload by accountant
-- **Scenarios:** what the agent does and what the person decides, grouped by topic
-- **Just ask in plain language:** example questions to the agent, with sources
-- **Comparison:** Moriz vs. spreadsheets, reporting services and CRMs
-- **Testimonials** from customer interviews
-- **Security:** role-based access, activity log, nothing is sent without the user’s approval
-- **Onboarding, pricing, FAQ** and a contact form
-
-## Local terms
-
-| On the page | What it means |
-|---|---|
-| 1C | The dominant accounting software in Kazakhstan and other CIS countries |
-| LLP | Limited liability partnership, the most common company type in Kazakhstan |
-| Sole prop. | Sole proprietor (individual entrepreneur) |
-| Form 300.00 | Kazakhstan’s quarterly VAT return |
-| ₸ | Kazakhstani tenge. Prices are shown in local currency |
+| 1C | The standard accounting software across the CIS. Moriz reads its exports instead of replacing it |
+| amoCRM, Bitrix24, MoySklad | CRM and inventory tools widely used by CIS small businesses |
+| LLP | Limited liability partnership, a common company type in the region |
+| Reconciliation statement | A document where a firm and its client confirm their mutual balances, usually every quarter |
 
 ## Tech
 
-A single static HTML file with inline CSS and JS, no dependencies or build step. Hosted on GitHub Pages.
+One static HTML file with inline CSS and JS, hosted on GitHub Pages. No build step.
 
-## Status
-
-- Copy and positioning are being tested
-- No WhatsApp number yet: the button scrolls to the form
-- The contact form is a prototype and doesn’t send data
+Product screens use demo data. The contact form and the WhatsApp button are placeholders and don’t send anything.
